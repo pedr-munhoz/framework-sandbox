@@ -14,6 +14,7 @@ public class PublicationYearRuleTests
         new(new FixedClock(DateTimeOffset.Parse(utcInstant, System.Globalization.CultureInfo.InvariantCulture)));
 
     [Theory]
+    [InlineData(1, true)]
     [InlineData(1965, true)]
     [InlineData(2026, true)]
     [InlineData(2027, false)]
