@@ -12,6 +12,7 @@ builder.Services.AddDbContext<CatalogueDbContext>(o =>
 
 builder.Services.AddSingleton(TimeProvider.System);
 builder.Services.AddScoped<AddBook>();
+builder.Services.AddSingleton<PublicationYearRule>();
 
 var app = builder.Build();
 
